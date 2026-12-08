@@ -625,3 +625,10 @@ body { overflow-x: clip; }
 .w-open { min-height: 44px; margin-top: 8px; }
 .site-footer a { display: inline-flex; align-items: center; min-height: 44px; }
 .site-footer { padding-top: 12px; }
+
+/* Development page entry point */
+.work-more { margin: 32px 0 0; }
+@media (min-width: 721px) and (max-width: 920px) {
+  .nav-menu { gap: 12px; }
+  .nav-menu a { font-size: .86rem; }
+}

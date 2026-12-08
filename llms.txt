@@ -9,6 +9,7 @@ Contact: shethdharmik3@gmail.com · LinkedIn: https://www.linkedin.com/in/dharmi
 ## Main pages
 
 - [Portfolio home](https://dharmiksheth.vercel.app/): About, services, process, projects, AI video work, experience, skills and contact
+- [Development work](https://dharmiksheth.vercel.app/development): Web development, Python automation, n8n workflows, and AI integrations
 - [Resume (PDF)](https://dharmiksheth.vercel.app/assets/Dharmik_Sheth_Resume.pdf): Full CV
 
 ## Services
@@ -24,6 +25,7 @@ Contact: shethdharmik3@gmail.com · LinkedIn: https://www.linkedin.com/in/dharmi
 - SEO Automation Toolkit: Ten Python tools (meta tag scraper and optimizer, image URL extractor, alt tag checker, internal link analyzer, AI generators for titles, meta descriptions, blogs and articles); used daily, cutting audit turnaround roughly in half
 - n8n Content Workflow: Automated pipeline connecting AI content generation, review and WordPress publishing with no manual handoffs
 - AI Website Chatbot: AI chatbot for an engineering services company website, answering visitor questions from a custom knowledge base with Google Gemini and capturing leads by email
+- [PennyWise](https://pennyproject.vercel.app/): Next.js budgeting dashboard for expenses, budgets, and recurring transactions
 - Content Asset Library: Case studies, guides, checklists and downloadable resources supporting organic acquisition and guest-post placement
 - AI video ads: Short-form video ads for a US client promoting products and services on social media and in paid ads (ongoing campaign for a Google review stand product); all presenters and scenes are AI-generated
 
