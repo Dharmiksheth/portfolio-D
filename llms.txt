@@ -10,7 +10,7 @@ Contact: shethdharmik3@gmail.com · LinkedIn: https://www.linkedin.com/in/dharmi
 
 - [Portfolio home](https://dharmiksheth.vercel.app/): About, services, process, projects, AI video work, experience, skills and contact
 - [Development work](https://dharmiksheth.vercel.app/development): Live websites for Tesla Mechanical Designs, Tesla Outsourcing Services, Tesla CAD UK, BIM Services India, and GeM Gujarat, plus web apps and AI integrations
-- [Resume (PDF)](https://dharmiksheth.vercel.app/assets/Dharmik_Sheth_Resume.pdf): Full CV
+- [Resume (PDF)](https://dharmiksheth.vercel.app/assets/Dharmik_Sheth_Resume_2026.pdf): Full CV
 
 ## Services
 
@@ -22,6 +22,8 @@ Contact: shethdharmik3@gmail.com · LinkedIn: https://www.linkedin.com/in/dharmi
 ## Projects
 
 - [Sheet Metal Design & Bend Calculator](https://sheet-metal-design-alpha.vercel.app/): Live sheet metal design website with an interactive [Bend Calculator](https://sheet-metal-design-alpha.vercel.app/tools/bend-calculator) for engineers and fabricators
+- Automated B2B Lead Generation: AI-assisted daily lead pipeline for an engineering design firm on Apollo.io, screening US product engineering and IoT companies, revealing verified emails and feeding Instantly.ai campaigns (113 verified leads on the first run)
+- AI LinkedIn Outreach System: Two-profile LinkedIn outreach built with AI agents (Claude), with daily connection requests, personalised A/B-tested first messages and full tracking
 - SEO Automation Toolkit: Ten Python tools (meta tag scraper and optimizer, image URL extractor, alt tag checker, internal link analyzer, AI generators for titles, meta descriptions, blogs and articles); used daily, cutting audit turnaround roughly in half
 - n8n Content Workflow: Automated pipeline connecting AI content generation, review and WordPress publishing with no manual handoffs
 - AI Website Chatbot: AI chatbot for an engineering services company website, answering visitor questions from a custom knowledge base with Google Gemini and capturing leads by email
@@ -37,6 +39,7 @@ Contact: shethdharmik3@gmail.com · LinkedIn: https://www.linkedin.com/in/dharmi
 
 ## Skills
 
+- Lead generation: B2B prospecting, Apollo.io, Instantly.ai, ICP definition, cold email campaigns, LinkedIn outreach, sales automation, market research
 - SEO: technical, on-page, off-page, keyword research, competitor analysis, audits, link building, guest posting, content strategy, local SEO
 - Programming: Python, automation scripting, web scraping, API integration, HTML/CSS/JS
 - AI & automation: prompt engineering, n8n, ChatGPT, Claude, Gemini, Google Flow, AI content and video generation
