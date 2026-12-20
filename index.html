@@ -20,7 +20,9 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap"></noscript>
   <link rel="preload" as="image" href="assets/img/dharmik-cutout.webp">
   <link rel="stylesheet" href="css/site.css?v=20261208">
 
@@ -119,7 +121,7 @@
       </h1>
 
       <div class="hero-photo">
-        <img src="assets/img/dharmik-cutout.webp" width="900" height="1174" alt="Dharmik Sheth in a navy blazer" fetchpriority="high">
+        <img src="assets/img/dharmik-cutout.webp" srcset="assets/img/dharmik-cutout-480.webp 480w, assets/img/dharmik-cutout-640.webp 640w, assets/img/dharmik-cutout.webp 900w" sizes="(max-width: 720px) 88vw, 420px" width="900" height="1174" alt="Dharmik Sheth in a navy blazer" fetchpriority="high">
       </div>
 
       <div class="hero-foot wrap">
