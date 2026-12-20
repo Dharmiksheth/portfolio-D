@@ -684,3 +684,8 @@ body { overflow-x: clip; }
 @media (max-width:640px) { .case-flow li:not(:last-child)::after { content:"↓"; right:50%; top:auto; bottom:-14px; transform:translateX(50%); } }
 .case-block .case-result { font-size:1.05rem; color:#e6e6ea; }
 .case-block .btn-ink { display:inline-flex; margin-top:6px; }
+
+/* Step-by-step detail under the flow */
+.case-steps { list-style:none; padding:0; margin:22px 0 0; }
+.case-steps li { margin-bottom:12px; color:#c9cad2; }
+.case-steps strong { color:#f1f1f3; }
