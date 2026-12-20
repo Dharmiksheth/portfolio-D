@@ -632,3 +632,18 @@ body { overflow-x: clip; }
   .nav-menu { gap: 12px; }
   .nav-menu a { font-size: .86rem; }
 }
+
+/* Project case study pages and card links */
+.w-page { display:inline-block; margin-left:14px; font-size:.9rem; text-decoration:underline; text-underline-offset:3px; color:inherit; min-height:44px; line-height:44px; }
+.case-body { background:#0b0b0c; color:#f5f5f7; margin:0; }
+.case-top, .case-foot { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; max-width:760px; margin:0 auto; padding:24px 16px; font-size:.95rem; }
+.case-back { color:#f5f5f7; min-height:44px; line-height:44px; }
+.case { max-width:760px; margin:0 auto; padding:24px 16px 56px; line-height:1.6; }
+.case h1 { font-size:clamp(1.8rem,4vw,2.6rem); line-height:1.1; margin:0 0 16px; }
+.case h4 { margin:28px 0 8px; font-size:1.05rem; }
+.case p { margin:0 0 14px; }
+.case ul { padding-left:20px; margin:0 0 14px; }
+.case li { margin-bottom:6px; }
+.case .w-tags, .case .pm-num { color:#9a9aa3; font-size:.9rem; }
+.case-foot { border-top:1px solid #222; color:#9a9aa3; }
+.case-foot a { color:inherit; }

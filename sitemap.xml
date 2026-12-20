@@ -2,9 +2,33 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dharmiksheth.vercel.app/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-20</lastmod>
   </url>
   <url>
     <loc>https://dharmiksheth.vercel.app/development</loc>
+  </url>
+  <url>
+    <loc>https://dharmiksheth.vercel.app/projects/seo-automation-toolkit</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://dharmiksheth.vercel.app/projects/n8n-content-workflow</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://dharmiksheth.vercel.app/projects/ai-website-chatbot</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://dharmiksheth.vercel.app/projects/content-asset-library</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://dharmiksheth.vercel.app/projects/b2b-lead-generation</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://dharmiksheth.vercel.app/projects/linkedin-outreach-system</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
 </urlset>
