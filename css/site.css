@@ -691,3 +691,6 @@ body { overflow-x: clip; }
 .case-steps strong { color:#f1f1f3; }
 
 .case-updated { font-family:var(--mono); font-size:.78rem; text-transform:uppercase; letter-spacing:.08em; color:#8d9099; margin:-20px 0 32px; }
+
+.case-faq h3 { font-size:1.05rem; line-height:1.3; margin:20px 0 6px; color:#f1f1f3; letter-spacing:-0.01em; }
+.case-faq p { margin-bottom:0; }
