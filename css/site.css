@@ -694,3 +694,6 @@ body { overflow-x: clip; }
 
 .case-faq h3 { font-size:1.05rem; line-height:1.3; margin:20px 0 6px; color:#f1f1f3; letter-spacing:-0.01em; }
 .case-faq p { margin-bottom:0; }
+
+/* Accessibility: step numbers need sufficient contrast on dark backgrounds */
+.s-num { color: var(--blue-soft, #8aa4ff); }
