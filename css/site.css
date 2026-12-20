@@ -647,3 +647,15 @@ body { overflow-x: clip; }
 .case .w-tags, .case .pm-num { color:#9a9aa3; font-size:.9rem; }
 .case-foot { border-top:1px solid #222; color:#9a9aa3; }
 .case-foot a { color:inherit; }
+
+/* Case page navigation and calls to action */
+.case-name { font-weight:800; color:#f5f5f7; text-decoration:none; min-height:44px; line-height:44px; }
+.case-top .btn { margin:0; }
+.case-cta { margin-top:48px; padding:28px; border:1px solid #2a2a30; border-radius:14px; background:#111114; }
+.case-cta p { margin:0 0 18px; color:#d6d6dc; }
+.case-btns { display:flex; gap:12px; flex-wrap:wrap; }
+.case-btns .btn, .case .btn { margin:0 8px 8px 0; }
+.case-body .btn { color:#f5f5f7; border-color:#f5f5f7; }
+.case-body .btn:not(.btn-line) { background:#f5f5f7; color:#0b0b0c; }
+.case-body .btn-line { border-color:rgba(245,245,247,.45); }
+.case-body .btn-line:hover { background:#f5f5f7; color:#0b0b0c; border-color:#f5f5f7; }
