@@ -9,7 +9,6 @@ Contact: shethdharmik3@gmail.com · LinkedIn: https://www.linkedin.com/in/dharmi
 ## Main pages
 
 - [Portfolio home](https://dharmiksheth.vercel.app/): About, services, process, projects, AI video work, experience, skills and contact
-- [Development work](https://dharmiksheth.vercel.app/development): Live websites for Tesla Mechanical Designs, Tesla Outsourcing Services, Tesla CAD UK, BIM Services India, and GeM Gujarat, plus web apps and AI integrations
 - [Resume (PDF)](https://dharmiksheth.vercel.app/assets/Dharmik_Sheth_Resume_2026.pdf): Full CV
 
 ## Services
