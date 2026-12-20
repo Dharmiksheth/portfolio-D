@@ -659,3 +659,8 @@ body { overflow-x: clip; }
 .case-body .btn:not(.btn-line) { background:#f5f5f7; color:#0b0b0c; }
 .case-body .btn-line { border-color:rgba(245,245,247,.45); }
 .case-body .btn-line:hover { background:#f5f5f7; color:#0b0b0c; border-color:#f5f5f7; }
+
+/* Case-study buttons on project cards and popups */
+.w-case { position:relative; z-index:2; display:inline-flex; align-items:center; gap:8px; margin-top:14px; padding:12px 20px; border-radius:999px; background:var(--blue); color:#fff; font-weight:600; font-size:.95rem; text-decoration:none; }
+.w-case:hover { filter:brightness(1.08); }
+.pm .w-case { margin-top:12px; }
