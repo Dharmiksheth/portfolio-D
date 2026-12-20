@@ -43,3 +43,12 @@ Contact: shethdharmik3@gmail.com · LinkedIn: https://www.linkedin.com/in/dharmi
 - Programming: Python, automation scripting, web scraping, API integration, HTML/CSS/JS
 - AI & automation: prompt engineering, n8n, ChatGPT, Claude, Gemini, Google Flow, AI content and video generation
 - Tools: WordPress, Google Analytics 4, Google Search Console, Canva, Google Vids
+
+## Case studies
+- [SEO Automation Toolkit](https://dharmiksheth.vercel.app/projects/seo-automation-toolkit): Ten Python tools for on-page SEO audits: metadata, images, alt text, internal links and AI-drafted titles and descriptions.
+- [n8n Content Workflow](https://dharmiksheth.vercel.app/projects/n8n-content-workflow): Automated pipeline connecting AI content generation, review and WordPress publishing in n8n.
+- [AI Website Chatbot](https://dharmiksheth.vercel.app/projects/ai-website-chatbot): AI chatbot that answers visitor questions from a custom knowledge base and emails leads to sales.
+- [Content Asset Library](https://dharmiksheth.vercel.app/projects/content-asset-library): Case studies, guides and checklists on mechanical design, FEA/CFD, sheet metal and reverse engineering.
+- [Automated B2B Lead Generation](https://dharmiksheth.vercel.app/projects/b2b-lead-generation): Daily AI-assisted lead pipeline on Apollo.io and Instantly.ai; 113 verified leads on the first run.
+- [AI LinkedIn Outreach System](https://dharmiksheth.vercel.app/projects/linkedin-outreach-system): Two-profile LinkedIn outreach built with AI agents (Claude), with daily requests, A/B-tested messages and tracking.
+- [Sheet Metal Design Services](https://dharmiksheth.vercel.app/projects/sheet-metal-design-services): DFM analysis, precision drafting, enclosure design and an interactive Bend Calculator.

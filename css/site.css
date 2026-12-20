@@ -689,3 +689,5 @@ body { overflow-x: clip; }
 .case-steps { list-style:none; padding:0; margin:22px 0 0; }
 .case-steps li { margin-bottom:12px; color:#c9cad2; }
 .case-steps strong { color:#f1f1f3; }
+
+.case-updated { font-family:var(--mono); font-size:.78rem; text-transform:uppercase; letter-spacing:.08em; color:#8d9099; margin:-20px 0 32px; }
